@@ -1,0 +1,81 @@
+{
+  "student": [
+    {
+      "id": "11e9",
+      "name": "Simran Sharma",
+      "email": "1@gmail.com",
+      "Course": "bba",
+      "age": "16"
+    },
+    {
+      "id": "b0f2",
+      "name": "Pawan Sharma",
+      "email": "2@gmail.com",
+      "Course": "bba",
+      "age": "55"
+    },
+    {
+      "id": "9323",
+      "name": "Avnish Mishra",
+      "email": "3@gmail.com",
+      "Course": "B.tech",
+      "age": "24"
+    },
+    {
+      "id": "2748",
+      "name": "himanshu Taneja ",
+      "email": "4@gmail.com",
+      "Course": "B.ed",
+      "age": "21"
+    },
+    {
+      "id": "4026",
+      "name": "khushboo Pal",
+      "email": "simranshkvs@gmail.com",
+      "Course": " btexh",
+      "age": "19"
+    },
+    {
+      "id": "f43c",
+      "name": "Bhupesh",
+      "email": "simranshkvs@gmail.com",
+      "Course": "B.tech",
+      "age": "23"
+    },
+    {
+      "id": "1382",
+      "name": "SUSHEEL",
+      "email": "simranshkvs@gmail.com",
+      "Course": "B.ed",
+      "age": "78"
+    },
+    {
+      "id": "f0d0",
+      "name": "Pawan kumar sharma",
+      "email": "mykomaldude@gmail.com",
+      "Course": "BCA",
+      "age": "25"
+    },
+    {
+      "id": "e45c",
+      "name": "Vishal Mishra",
+      "email": "vishalshayri@gmail.com",
+      "Course": "bca",
+      "age": "45"
+    },
+    {
+      "id": "80f8",
+      "name": "SUSHEEL",
+      "email": "simranshkvs@gmail.com",
+      "Course": "BCA",
+      "age": "56"
+    },
+    {
+      "id": "6982",
+      "name": "Pawan kumar sharma",
+      "email": "mykomaldude@gmail.com",
+      "Course": "bba",
+      "age": "19"
+    }
+  ]
+}
